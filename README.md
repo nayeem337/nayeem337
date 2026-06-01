@@ -9,7 +9,7 @@ I build secure, scalable, and maintainable web applications using
 
 Currently focused on **Laravel backend architecture, API security, database optimization, clean code, and real-world web application development.**
 
-📍 Based in Bangladesh 🇧🇩
+Based in Bangladesh 🇧🇩
 
 </div>
 
