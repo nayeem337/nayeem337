@@ -5,7 +5,7 @@
 ### PHP & Laravel Developer | Backend Engineer | REST API Developer
 
 I build secure, scalable, and maintainable web applications using  
-**PHP, Laravel, MySQL, REST APIs, and modern backend development practices.**
+**PHP, Laravel, MySQL, PostgreSQL, REST APIs, and modern backend development practices.**
 
 Currently focused on **Laravel backend architecture, API security, database optimization, clean code, and real-world web application development.**
 
