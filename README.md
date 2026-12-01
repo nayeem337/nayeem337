@@ -78,6 +78,7 @@ Based in Bangladesh 🇧🇩
 - Authentication & Authorization Systems
 - Admin Panel & CRUD System Development
 - MySQL Database Design & Optimization
+- PostgreSQL Database Design & Optimization
 - Backend Bug Fixing & Performance Improvement
 - API Validation, Middleware, Resource, and Request Handling
 - Clean Code & Laravel Best Practices
