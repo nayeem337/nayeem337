@@ -101,6 +101,7 @@ class BackendEngineer
         "Laravel",
         "REST API",
         "MySQL",
+        "PostgreSQL",
         "Authentication",
         "Authorization",
         "Database Optimization",
